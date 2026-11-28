@@ -31,7 +31,7 @@ I enjoy swimming, meeting new people and travelling. I've visited Cape Town, Mal
 
 - 🌐 Website: *add your website address here*
 - 💼 [LinkedIn](https://www.linkedin.com/in/akhere-otoide-273a9b452/)
-- ✉️ [hollakhere@aol.com](mailto:a.otoide@zohomail.com.au)
+- ✉️ [a.otoide@zohomail.com.au](mailto:a.otoide@zohomail.com.au)
 
 I'm open to employment opportunities, freelance projects and collaborations.
 
